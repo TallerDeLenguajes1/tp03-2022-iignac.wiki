@@ -16,7 +16,7 @@ Algunos usos específicos:
 ### La wiki de github ###
 Cada repositorio de github viene equipado con una sección para hospedar documentación e información, llamada wiki. Se puede usar el wiki del repositorio para compartir contenido extenso sobre el proyecto, como cómo usarlo, cómo se diseñó o sus principios básicos. En un archivo README se informa qué puede hacer el proyecto, mientras que se puede usar un wiki para proporcionar documentación adicional.
 
-#### Algunas características de la wiki de gituhub: ####
+#### Algunas características de la wiki de github: ####
 * Si crea un wiki en un repositorio público, el wiki está disponible para cualquier persona con acceso a su instancia de Servidor de GitHub. Si crea un wiki en un repositorio privado o interno, solo las personas con acceso al repositorio pueden acceder al wiki. 
 * se pueden editar de manera remota GitHub o localmente. De manera predeterminada, solo las personas con acceso de escritura a su repositorio pueden realizar cambios en los wikis, aunque puede permitir que todos en su instancia de Servidor de GitHub contribuyan a un wiki en un repositorio público. 
 
