@@ -13,7 +13,7 @@ Algunos usos específicos:
 * Publicaciones digitales, especialmente si sus características y organización no están obligadas a seguir el patrón típico de una publicación periódica.
 * Repositorios de documentos de organizaciones educativas tales como colegios, institutos, departamentos didácticos, bibliotecas, etc.
  
-### La wiki de gituhub ###
+### La wiki de github ###
 Cada repositorio de github viene equipado con una sección para hospedar documentación e información, llamada wiki. Se puede usar el wiki del repositorio para compartir contenido extenso sobre el proyecto, como cómo usarlo, cómo se diseñó o sus principios básicos. En un archivo README se informa qué puede hacer el proyecto, mientras que se puede usar un wiki para proporcionar documentación adicional.
 
 #### Algunas características de la wiki de gituhub: ####
