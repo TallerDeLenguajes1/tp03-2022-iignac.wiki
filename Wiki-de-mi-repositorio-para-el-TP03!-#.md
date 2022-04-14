@@ -19,3 +19,4 @@ Cada repositorio de github viene equipado con una sección para hospedar documen
 #### Algunas características de la wiki de gituhub: ####
 * Si crea un wiki en un repositorio público, el wiki está disponible para cualquier persona con acceso a su instancia de Servidor de GitHub. Si crea un wiki en un repositorio privado o interno, solo las personas con acceso al repositorio pueden acceder al wiki. 
 * se pueden editar de manera remota GitHub o localmente. De manera predeterminada, solo las personas con acceso de escritura a su repositorio pueden realizar cambios en los wikis, aunque puede permitir que todos en su instancia de Servidor de GitHub contribuyan a un wiki en un repositorio público. 
+
